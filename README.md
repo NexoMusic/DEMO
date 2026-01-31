@@ -75,6 +75,39 @@ Opcionalmente, crea un comando global:
 - Si usas filtros (blur/overlays/orientación), FFmpeg debe recodificar el video. Se configura una calidad alta (`CRF 18` en CPU o `CQ 19` en NVENC).
 - Si deseas un tamaño/resolución exacta, usa `--target-width` y `--target-height`.
 
+## Cómo probarlo (guía rápida)
+
+1. Verifica que sea ejecutable:
+
+```bash
+./install.sh
+./video_cutter.py --help
+```
+
+2. Prueba básica de cortes:
+
+```bash
+./video_cutter.py /ruta/video.mp4 --segment-seconds 59
+```
+
+3. Prueba con orientación y blur:
+
+```bash
+./video_cutter.py /ruta/video.mp4 --orientation both --blur-background
+```
+
+4. Prueba con logo, overlay y NVENC:
+
+```bash
+./video_cutter.py /ruta/video.mp4 \
+  --logo /ruta/logo.png \
+  --logo-size 200x200 \
+  --logo-opacity 0.85 \
+  --logo-position 20,20 \
+  --overlay-avi /ruta/overlay.avi \
+  --encoder nvenc
+```
+
 ## Ejemplo para solo horizontal
 
 ```bash
