@@ -19,6 +19,17 @@ Opcionalmente, crea un comando global:
 ./install.sh --symlink
 ```
 
+## Generar un EXE en Windows (ZIP listo para compartir)
+
+1. Abre PowerShell en Windows dentro de la carpeta del proyecto.
+2. Ejecuta:
+
+```powershell
+.\build_windows_exe.ps1
+```
+
+Esto genera `video_cutter_windows.zip` con `video_cutter.exe` dentro.
+
 ## Uso rápido
 
 ```bash
